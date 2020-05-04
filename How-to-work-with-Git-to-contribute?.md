@@ -170,7 +170,7 @@ Fill needed information in the form and create pull request.
 
 ![](https://storage.covid19datahub.io/wiki/pullrequest3.png)
 
-We shall review your changes shortly and let you know.
+We shall review your changes shortly and thank you for your help!
 
 
 
