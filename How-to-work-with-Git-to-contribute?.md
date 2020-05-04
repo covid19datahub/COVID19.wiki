@@ -25,7 +25,7 @@ Before you start, make sure we really do not read from the source already. Even 
 
 To make a contribution, start with **forking the repository** into your own personal Github.
 
-![](https://drive.google.com/uc?export=view&id=1x-NekySYsZFytJWMR5C5ZUHhDBYE5kPj)
+![](https://storage.covid19datahub.io/wiki/fork.png)
 
 After the forking process you will be automatically forwarded to your fork. Its URL is `https://github.com/<user>/COVID19.git`, where `<user>` is your Github username.
 
@@ -35,15 +35,15 @@ After the forking process you will be automatically forwarded to your fork. Its 
 
 ### Cloning using Github desktop
 
-![githubdesktop_clone1.png](https://drive.google.com/uc?export=view&id=1Ya7JIWrPBdkhaCsgTG1J0_irUtZ075BC)
-![githubdesktop_clone2.png](https://drive.google.com/uc?export=view&id=17uh_eV74L_2QhNaSKMrmydFK0YFEUXGT)
+![](https://storage.covid19datahub.io/wiki/githubdesktop_clone1.png)
+![](https://storage.covid19datahub.io/wiki/githubdesktop_clone2.png)
 
 ### Cloning using RStudio
 
-![rstudio_clone1.png](https://drive.google.com/uc?export=view&id=1FJwEN4VrvqxRfbLnr410iW8wyYw_taSw)
-![rstudio_clone2.png](https://drive.google.com/uc?export=view&id=1ULcgv4tZwM8z5h6PrYyoyEmqtZ3fYMY-)
-![rstudio_clone3.png](https://drive.google.com/uc?export=view&id=1G9MP6P3MmA7LUBtZIyHCppl_ACXytmtC)
-![rstudio_clone4.png](https://drive.google.com/uc?export=view&id=16ZF5zGeqb9jFJSqqTicP4wLpesvuD6_u)
+![](https://storage.covid19datahub.io/wiki/rstudio_clone1.png)
+![](https://storage.covid19datahub.io/wiki/rstudio_clone2.png)
+![](https://storage.covid19datahub.io/wiki/rstudio_clone3.png)
+![](https://storage.covid19datahub.io/wiki/rstudio_clone4.png)
 
 ### Cloning using CLI
 
@@ -60,11 +60,12 @@ After cloning you can optionally create a **branch** for your changes. This will
 
 ### Branching using Github desktop
 
-![githubdesktop_branch1.png](https://drive.google.com/uc?export=view&id=1dW7L2s4KqWuXsEqzp_4i6BTLhc6fYnzz)
-![githubdesktop_branch2.png](https://drive.google.com/uc?export=view&id=1TsddWETvS7vD7Ngzvzc2lL-W5Rjw3AQI)
+![](https://storage.covid19datahub.io/wiki/githubdesktop_branch1.png)
+![](https://storage.covid19datahub.io/wiki/githubdesktop_branch2.png)
+
 ### Branching using RStudio
 
-![rstudio_branch.png](https://drive.google.com/uc?export=view&id=1EB838bsxFixKPhifagCKK3GJe-OksW6i)
+![](https://storage.covid19datahub.io/wiki/rstudio_branch.png)
 
 ### Branching using CLI
 
@@ -107,7 +108,7 @@ All the relevant information about implementation can be found in [README.md](ht
 
 Once you are done, test the functionality, do not forget first to build the package (in RStudio `Build > Intall and Restart`).
 
-![rstudio_build.png](https://drive.google.com/uc?export=view&id=12X76zvRbgy_IO8UnE-HFigpNsp_7-J8D)
+![](https://storage.covid19datahub.io/wiki/rstudio_build.png)
 
 To run your code, type into R console:
 
@@ -134,12 +135,12 @@ If the update is ready, publish your changes by commiting and pushing. It can be
 ### Commiting in RStudio
 
 
-![rstudio_commit1.png](https://drive.google.com/uc?export=view&id=1NjLN3tUN8EGdJEUbm0mweg6llWJwpfqW)
-![rstudio_commit2.png](https://drive.google.com/uc?export=view&id=1T61H2zAQTL-Zrkmz_99F7gRhZwrRAbR3)
+![](https://storage.covid19datahub.io/wiki/rstudio_commit1.png)
+![](https://storage.covid19datahub.io/wiki/rstudio_commit2.png)
 
 #### Commiting in Github desktop
 
-![githubdesktop_commit1.png](https://drive.google.com/uc?export=view&id=1U9ENBvjRLXawVYlYN4HYO2Or-2a0IurD)
+![](https://storage.covid19datahub.io/wiki/githubdesktop_commit1.png)
 
 ### Commiting in CLI
 
@@ -159,15 +160,15 @@ Open your repository fork in your browser.
 
 Create pull request from shown branch (master default) by `New pull request` (marked by yellow rectangle).
 
-![pullrequest1.png](https://drive.google.com/uc?export=view&id=1HcnoJRJ4otlgAjFg0vE8c1aEDzm-rNoB)
+![](https://storage.covid19datahub.io/wiki/pullrequest1.png)
 
 If you have created a new branch, click on `branches` (marked by red rectangle) to select branch to create pull request from.
 
-![pullrequest2.png](https://drive.google.com/uc?export=view&id=16pKdC3JJINTR4FgHDD_P7Rl_AmA0-G6g)
+![](https://storage.covid19datahub.io/wiki/pullrequest2.png)
 
 Fill needed information in the form and create pull request.
 
-![pullrequest3.png](https://drive.google.com/uc?export=view&id=1ceklLl0MFA4LqDrgqAaPyob3bxFQeS3w)
+![](https://storage.covid19datahub.io/wiki/pullrequest3.png)
 
 We shall review your changes shortly and let you know.
 
