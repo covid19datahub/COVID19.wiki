@@ -1,5 +1,3 @@
-# How-to work with Git to contribute?
-
 Let me explain how to use Git to contribute to the project. Three client interfaces are described - *CLI* (terminal), *Github Desktop* and *RStudio*.
 
 The procedure consists of following steps:
