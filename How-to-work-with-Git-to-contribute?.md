@@ -25,7 +25,7 @@ Before you start, make sure we really do not read from the source already. Even 
 
 To make a contribution, start with **forking the repository** into your own personal Github.
 
-![fork.png](https://drive.google.com/uc?export=view&id=1x-NekySYsZFytJWMR5C5ZUHhDBYE5kPj)
+![](https://drive.google.com/uc?export=view&id=1x-NekySYsZFytJWMR5C5ZUHhDBYE5kPj)
 
 After the forking process you will be automatically forwarded to your fork. Its URL is `https://github.com/<user>/COVID19.git`, where `<user>` is your Github username.
 
