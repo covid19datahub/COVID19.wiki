@@ -19,7 +19,7 @@ Your contribution is especially essential, if the data is described in a local l
 
 > In case of *United States* state data from Luisiana might be in French.
 
-Before you start, make sure we really do not read from the source already. Even if we have the data, the official data source is better than the general one. Sources are listed at [inst/extdata/db/_src.csv](https://github.com/covid19datahub/COVID19/blob/master/inst/extdata/db/_src.csv).
+Before you start, make sure we really do not read from the source already. Even if we have the data, the official data source is better than the general one. Sources are listed at [inst/extdata/db/_src.csv](https://github.com/covid19datahub/COVID19dev/blob/master/inst/extdata/db/_src.csv).
 
 ## Forking
 
@@ -27,7 +27,7 @@ To make a contribution, start with **forking the repository** into your own pers
 
 ![](https://storage.covid19datahub.io/wiki/fork.png)
 
-After the forking process you will be automatically forwarded to your fork. Its URL is `https://github.com/<user>/COVID19.git`, where `<user>` is your Github username.
+After the forking process you will be automatically forwarded to your fork. Its URL is `https://github.com/<user>/COVID19dev.git`, where `<user>` is your Github username.
 
 ## Cloning
 
@@ -49,9 +49,9 @@ After the forking process you will be automatically forwarded to your fork. Its 
 
 ```bash
 # either via https
-git clone https://www.github.com/<username>/COVID19.git
+git clone https://www.github.com/<username>/COVID19dev.git
 # or via ssh
-git clone ssh://git@github.com/<username>/COVID19.git
+git clone ssh://git@github.com/<username>/COVID19dev.git
 ```
 
 ## Branching (optional)
@@ -80,7 +80,7 @@ git checkout usa
 
 ## Implementation
 
-Data sources are implemented in `R/ds_*.R`, countries in `R/iso_*.R`. Copy template [R/ds_datasource.R](https://github.com/covid19datahub/COVID19/blob/master/R/ds_datasource.R) when creating a new datasource or [R/iso_ISO.R](https://github.com/covid19datahub/COVID19/blob/master/R/iso_ISO.R) when creating a new country.
+Data sources are implemented in `R/ds_*.R`, countries in `R/iso_*.R`. Copy template [R/ds_datasource.R](https://github.com/covid19datahub/COVID19dev/blob/master/R/ds_datasource.R) when creating a new datasource or [R/iso_ISO.R](https://github.com/covid19datahub/COVID19dev/blob/master/R/iso_ISO.R) when creating a new country.
 
 ```bash
 # create a datasource
@@ -95,14 +95,14 @@ cp R/iso_ISO.R R/iso_USA.R # USA
   * Level 2 = US states (*Texas*, *California*, *Florida*, ...)
   * Level 3 = US municipalities (*New York*, *Miami*, *Wappingers Falls*, ...)
 * Function `USA()` fetches data by calling datasource function `govUS()` from `R/ds_govUS.R`.
-* Regional/city data must define column `id`, matching the slow changing data id in [inst/extdata/db/*.csv`](https://github.com/covid19datahub/COVID19/blob/master/inst/extdata/db/_src.csv).
+* Regional/city data must define column `id`, matching the slow changing data id in [inst/extdata/db/*.csv`](https://github.com/covid19datahub/COVID19dev/blob/master/inst/extdata/db/_src.csv).
 * Unavailable data
   * Return `NULL` if data on a certain level is not available.
   * Specify only variables the data is available for. Missing variables are handled.
   * Missing data on some dates are also handled.
   * Sorting is handled. If you sum cumulatively, you must sort it before!
 
-All the relevant information about implementation can be found in [README.md](https://github.com/covid19datahub/COVID19/blob/master/README.md) or [CONTRIBUTING.md](https://github.com/covid19datahub/COVID19/blob/master/CONTRIBUTING.md). 
+All the relevant information about implementation can be found in [README.md](https://github.com/covid19datahub/COVID19dev/blob/master/README.md) or [CONTRIBUTING.md](https://github.com/covid19datahub/COVID19dev/blob/master/CONTRIBUTING.md). 
 
 ## Build and test
 
