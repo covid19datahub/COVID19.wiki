@@ -1,4 +1,4 @@
-Here will be added data sources that are to be integrated. Let us know what you are working on. Drop us a message on [Slack](https://join.slack.com/t/covid19datahub/shared_invite/zt-dld2grt2-vmso7HkI8yFabW5R_mAZJw).
+Here will be added data sources that are to be integrated. Let us know what you are working on.
 
 | Country        | URL                                                                      | Who                       | Level                                     |
 | -------------- | ------------------------------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ |
