@@ -1,5 +1,3 @@
-## Find the data
-
 ### Which data-sources are eligible?
 
 - Official, complete, fast-updating. If missing, well-documented and well-structured sources are accepted.
@@ -13,7 +11,7 @@
 - Search online for a new data-source
 
   
-## Write the function
+## Write the R function
 
 Create a new `ds_*` file, named with the domain of the data source: eg `ds_domain_com`. 
 Open the file and define a function doing the following:
