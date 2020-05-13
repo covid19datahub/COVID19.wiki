@@ -31,3 +31,7 @@ If you followed the instructions up to here, your request will most likely be ac
 - **Modify** what the administrator asked you
 
 - **Create** the pull request again
+
+## Earn a badge
+
+Once your pull request has been accepted, we will award you a [badge](https://eu.badgr.com/public/badges/MC89IAjTTLGs3geP3xHjRw)!
