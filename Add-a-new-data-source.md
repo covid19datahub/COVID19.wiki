@@ -1,10 +1,10 @@
-### Which data-sources are eligible?
+Which data-sources are eligible?
 
 - Official, complete, fast-updating. If missing, well-documented and well-structured sources are accepted.
 
 - To have a better idea, check out the [sources](https://github.com/covid19datahub/COVID19dev/tree/master/R) that have already been implemented (`ds_*` files).
 
-### How to find an eligible data-source?
+How to find an eligible data-source?
 
 - Check our list [of data-sources](https://github.com/covid19datahub/COVID19/blob/master/TODO.md) that have to be implemented 
 
