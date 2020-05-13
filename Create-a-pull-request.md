@@ -1,5 +1,6 @@
+Submit your work with a pull request. It will be considered for inclusion in the [COVID19](https://github.com/covid19datahub/COVID19) main repository!
 
-- **Fork** the repository
+- **Fork** the repository (top-right corner of this page)
 
   ![](http://storage.covid19datahub.io/wiki/ds_fork.png)
 
