@@ -14,7 +14,7 @@ How to find an eligible data-source?
 ## Write the R function
 
 Create a new `ds_*` file, named with the domain of the data source: eg `ds_domain_com`. 
-Open the file and define a function doing the following:
+Open the file and define the function `domain_com` doing the following:
 
 - **Load** the COVID19 and (if any) other required packages
 
@@ -93,14 +93,23 @@ Open the file and define a function doing the following:
 The utilities that you can find [here](https://covid19datahub.io/reference/) could save you a lot of time!
 
 
-## Test the function and the data
+## Check the format
 
-In order to test if your function is working, try answering the following questions.
+- Is the output of the function in the correct format? Use [`ds_check_format`](https://covid19datahub.io/reference/ds_check_format.html)
+- Is the function working properly with all the possible levels? Run [`ds_check_format`](https://covid19datahub.io/reference/ds_check_format.html) for all levels supported by your function.
 
-- Is the function returning a data-frame with correct column names?
-- Is the data coherent with the original source?
-- Is the data coherent with other sources? *(fast trick: google COVID19 + iso)*
-- Is the function working properly with all the possible levels?
+  ```R
+  # example: check the format of your newly implemented 'domain_com' data source
+  x <- domain_com(level = 1)
+  ds_check_format(x, level = 1)
+  ```
+
+## Check the data
+
+Try answering the following questions.
+
+- Are the data coherent with the original source?
+- Are the data coherent with other sources? (*fast trick*: google COVID19 + country)
 
 ## Submit your work
 
