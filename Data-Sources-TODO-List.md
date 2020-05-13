@@ -1,15 +1,15 @@
-Here will be added data sources that are to be integrated. Let us know what you are working on.
+- Here will be added data sources that are to be integrated. 
+- Get in touch on [Slack](https://join.slack.com/t/covid19datahub/shared_invite/zt-e921sryd-Sb97p~skvovQM6NuXFUNCw) and let us know what you are working on!
 
 | Country        | URL                                                                      | Who                       | Level                                     |
 | -------------- | ------------------------------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ |
-| Brasil         | https://covid.saude.gov.br/                                              |  Paolo Montemurro                                                | Easy |
-| France | <https://github.com/opencovid19-fr/data> | | Easy |
+| Brasil         | https://covid.saude.gov.br/                                              |                                                  | Easy |
 | Colombia | <https://www.datos.gov.co/Salud-y-Protecci-n-Social/Casos-positivos-de-COVID-19-en-Colombia/gt2j-8ykr> | | Intermediate |
 | Mexico | https://www.gob.mx/salud/documentos/datos-abiertos-152127?idiom=es | | Intermediate |
-| Russia         |  https://xn--80aesfpebagmfblc0a.xn--p1ai/information/                                           |                                             | Unknown |
 | Phillipines    | https://drive.google.com/drive/folders/10VkiUA8x7TS2jkibhSZK1gmWxFM-EoZP (origin: https://www.doh.gov.ph/covid19tracker) |  | Advanced |
 | Australia      | https://data.gov.au/search?q=covid                                       |                                                  | Advanced |
 | New Zealand    | https://www.health.govt.nz/our-work/diseases-and-conditions/covid-19-novel-coronavirus/covid-19-current-situation |           | Advanced |
 | Indonesia      | https://www.covid19.go.id/situasi-virus-corona/                          |  | Advanced |
 | Malaysia       | https://ukkdosm.github.io/covid-19                                       |                         | Advanced                |
 | Netherlands    | https://www.rivm.nl/coronavirus-covid-19/grafieken                       |                                                  | Advanced |
+| Russia         |  https://xn--80aesfpebagmfblc0a.xn--p1ai/information/                                           |                                             | Unknown |
