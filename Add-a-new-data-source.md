@@ -101,3 +101,7 @@ In order to test if your function is working, try answering the following questi
 - Is the data coherent with the original source?
 - Is the data coherent with other sources? *(fast trick: google COVID19 + iso)*
 - Is the function working properly with all the possible levels?
+
+## Submit your work
+
+Once you created the function and passed the tests, you're ready for the [pull request](https://github.com/covid19datahub/COVID19/wiki/Create-a-pull-request)!
