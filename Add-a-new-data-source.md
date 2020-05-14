@@ -10,13 +10,27 @@ How to find an eligible data-source?
 
 - Search online for a new data-source
 
+## Get started 
+
+Install the latest version of the package
+
+```R
+# install COVID19
+remotes::install_github("covid19datahub/COVID19")
+```
   
 ## Write the R function
 
-Create a new `ds_*` file, named with the domain of the data source: eg `ds_domain_com`. 
+Create a new `ds_*` file, named with the domain of the data source: eg `ds_domain_com`.
+ 
 Open the file and define the function `domain_com` doing the following:
 
 - **Load** the COVID19 and (if any) other required packages
+
+  ```R
+  # load COVID19
+  library("COVID19")
+  ```
 
 - **Download** the data 
 
