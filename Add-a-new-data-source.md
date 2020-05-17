@@ -6,7 +6,7 @@ Which data-sources are eligible?
 
 How to find an eligible data-source?
 
-- Check our list [of data-sources](https://github.com/covid19datahub/COVID19/blob/master/TODO.md) that have to be implemented 
+- Check our list [of data-sources](https://github.com/covid19datahub/COVID19/wiki/Data-Sources-TODO-List ) that have to be implemented 
 
 - Search online for a new data-source
 
