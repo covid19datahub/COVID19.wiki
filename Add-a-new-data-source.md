@@ -21,9 +21,7 @@ remotes::install_github("covid19datahub/COVID19")
   
 ## Write the R function
 
-Create a new `ds_*` file, named with the domain of the data source: eg `ds_domain_com`.
- 
-Open the file and define the function `domain_com` doing the following:
+Create a new file where you define a function taking care of the following:
 
 - **Load** the COVID19 and (if any) other required packages
 
@@ -104,8 +102,8 @@ Open the file and define the function `domain_com` doing the following:
 
 - **Return** the result
 
+**Hints**: you may want to have a look at the [functions](https://github.com/covid19datahub/COVID19/tree/master/R) that have already been implemented (ds_* files).
 The utilities that you can find [here](https://covid19datahub.io/reference/) could save you a lot of time!
-
 
 ## Check the format
 
@@ -113,8 +111,8 @@ The utilities that you can find [here](https://covid19datahub.io/reference/) cou
 - Is the function working properly with all the possible levels? Run [`ds_check_format`](https://covid19datahub.io/reference/ds_check_format.html) for all levels supported by your function.
 
   ```R
-  # example: check the format of your newly implemented 'domain_com' data source
-  x <- domain_com(level = 1)
+  # example: check the format of your newly implemented 'new_data_source' function
+  x <- new_data_source(level = 1)
   ds_check_format(x, level = 1)
   ```
 
