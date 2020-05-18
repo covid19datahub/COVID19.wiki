@@ -12,3 +12,5 @@
 | Malaysia       | https://ukkdosm.github.io/covid-19                                       |                         | Advanced                |
 | Netherlands    | https://www.rivm.nl/coronavirus-covid-19/grafieken                       |                                                  | Advanced |
 | Russia         |  https://xn--80aesfpebagmfblc0a.xn--p1ai/information/                                           |                                             | Unknown |
+| Mexico | https://datos.gob.mx/busca/dataset/informacion-referente-a-casos-covid-19-en-mexico | SALUD | Easy |
+
