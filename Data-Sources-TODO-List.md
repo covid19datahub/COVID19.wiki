@@ -13,4 +13,5 @@
 | Netherlands    | https://www.rivm.nl/coronavirus-covid-19/grafieken                       |                                                  | Advanced |
 | Russia         |  https://xn--80aesfpebagmfblc0a.xn--p1ai/information/                                           |                                             | Unknown |
 | Mexico | https://datos.gob.mx/busca/dataset/informacion-referente-a-casos-covid-19-en-mexico | | Easy |
+| Izrael | https://data.gov.il/dataset/covid-19 | | Easy |
 
