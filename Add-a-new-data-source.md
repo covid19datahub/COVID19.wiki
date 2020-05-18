@@ -36,7 +36,7 @@ Create a new file where you define a function taking care of the following:
   # example
   repo <- "https://raw.githubusercontent.com/opencovid19-fr"
   url  <- "/data/master/dist/chiffres-cles.csv"
-  x    <- read.csv(paste0(repo,url), cache = cache) 
+  x    <- read.csv(paste0(repo,url)) 
   ```
 
 - **Rename** the columns according to our [format](https://covid19datahub.io/articles/doc/data.html): 
