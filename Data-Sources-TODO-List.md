@@ -4,7 +4,6 @@
 | Country        | URL                                                                      | Who                       | Level                                     |
 | -------------- | ------------------------------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ |
 | Brasil         | https://covid.saude.gov.br/                                              |                                                  | Easy |
-| Colombia | <https://www.datos.gov.co/Salud-y-Protecci-n-Social/Casos-positivos-de-COVID-19-en-Colombia/gt2j-8ykr> | | Intermediate |
 | Mexico | https://www.gob.mx/salud/documentos/datos-abiertos-152127?idiom=es | | Intermediate |
 | Phillipines    | https://drive.google.com/drive/folders/10VkiUA8x7TS2jkibhSZK1gmWxFM-EoZP (origin: https://www.doh.gov.ph/covid19tracker) |  | Advanced |
 | Australia      | https://data.gov.au/search?q=covid                                       |                                                  | Advanced |
