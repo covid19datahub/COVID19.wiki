@@ -19,23 +19,20 @@ You can improve the csv files available by (programmatically or manually) fillin
 Let's start with a practical example:
 You find an authoritative source (in this case wikipedia) which contains information on the population and geographic data on the provinces of Colombia.
 
-![COL.csv before adding values](https:/storage.covid19datahub.io/wiki/1_csv_tutorial_covid.jpg)
+![COL.csv before adding values](https://storage.covid19datahub.io/wiki/1_csv_tutorial_covid.jpg)
 
 In this case at the link: https://en.wikipedia.org/wiki/Departments_of_Colombia you can obtain almost all the information you need concerning the population and the latitude and longitude data of the departments that you find in the csv file.
 In manual or programmatic way you can go to fill these values (in case it is done programmatically, the various identifiers can be useful to do a merge)
 
-![COL.csv after adding values](https:/storage.covid19datahub.io/wiki/2_csv_tutorial_covid.jpg)
+![COL.csv after adding values](https://storage.covid19datahub.io/wiki/2_csv_tutorial_covid.jpg)
 
-Once all the values you have found have been added, we will take care of updating the *[src.csv](https://github.com/covid19datahub/COVID19/blob/master/inst/extdata/src.csv)* file with the sources from which you have retrieved the information.
+Once all the values you have found have been added, we will take care of updating the [src.csv](https://github.com/covid19datahub/COVID19/blob/master/inst/extdata/src.csv) file with the sources from which you have retrieved the information.
 
 ## Submit your work
 
-Once you've completed your changes, you're ready for the pull request.
+Once you've completed your changes, you're ready for the pull request. Remember to fill in the form with information regarding your work. It's necessary to clearly state where the data come from (data source + year) in order to keep track of the sources
 
-![COL.csv pull_request](https:/storage.covid19datahub.io/wiki/3_csv_tutorial_covid.jpg)
-
-Remember to fill in the form with information regarding your work.
-It's necessary to clearly state where the data come from (data source + year) in order to keep track of the sources
+![COL.csv pull_request](https://storage.covid19datahub.io/wiki/3_csv_tutorial_covid.jpg)
 
 ## Earn a badge
 
