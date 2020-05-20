@@ -38,11 +38,11 @@ It is possible to suggest changes directly using the github web platform in 2 si
 
 - If you want to suggest a change for some values of a certain number of records, you can simply click on the icon highlighted in the image
 
-![FRA.csv before update](https://storage.covid19datahub.io/wiki/4_csv_tutorial_covid.jpg)
+![FRA.csv before update](https://storage.covid19datahub.io/wiki/4_csv_tutorial_covid.png)
 
 - Once you edit the file, you can proceed with the proposal for the change. Then, remember to submit your work by creating a pull requests as explained in the next paragraph.
 
-![FRA.csv after update](https://storage.covid19datahub.io/wiki/5_csv_tutorial_covid.jpg)
+![FRA.csv after update](https://storage.covid19datahub.io/wiki/5_csv_tutorial_covid.png)
 
 ## Submit your work
 
