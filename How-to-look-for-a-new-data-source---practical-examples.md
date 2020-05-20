@@ -1,12 +1,13 @@
 Finding up historical, official, well-structured and up-to-date data for COVID19 is not easy, especially for small countries.
 
-#### Retrieving data for a specific country:
+### Retrieving data for a specific country:
 Unfortunately, we can't give you a life-changing tip: the only methods you can use are:
 - Consult official government pages (you won't find well-structured data, especially for small countries)
 - Look for data-visualizations, and visit the data-provider
 - Google! Sometimes the first link is not the one containing the data... 
 
-#### Retrieving data for a missing country:
+
+### Retrieving data for a missing country:
 Here things are getting easier! Our informal suggestion is:
 - Look for data aggregators
 - Look at their sources
@@ -19,7 +20,8 @@ Some practical examples? (You can use them! There are still tons of non-implemen
 - https://github.com/TheEconomist/covid-19-excess-deaths-tracker
 
 
-#### Examples
+
+### Examples
 The following data-sources are not yet classified in the TODO, however, implementing them could be possible!
 Give them a check!
 
