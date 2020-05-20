@@ -23,7 +23,7 @@ Some practical examples? (You can use them! There are still tons of non-implemen
 The following data-sources are not yet classified in the TODO, however, implementing them could be possible!
 Give them a check!
 
-New Zealand https://www.health.govt.nz/our-work/diseases-and-conditions/covid-19-novel-coronavirus/covid-19-current-situation/covid-19-current-cases
+New Zealand https://www.health.govt.nz/our-work/diseases-and-conditions/covid-19-novel-coronavirus/covid-19-current-situation/covid-19-current-cases \\
 Germany reshaped https://data.world/liz-friedman/covid-19-in-germany
 Hong Kong Department of Health: https://www.chp.gov.hk/en/features/102465.html
 Macau Government: https://www.ssm.gov.mo/portal/
