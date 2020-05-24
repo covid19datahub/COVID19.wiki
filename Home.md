@@ -1,5 +1,5 @@
 - [Add a new data source](https://github.com/covid19datahub/COVID19/wiki/Add-a-new-data-source)
-- [Add geographic and demographic information](https://github.com/covid19datahub/COVID19/wiki/Add-information-to-our-datasets)
+- [Add information to our datasets](https://github.com/covid19datahub/COVID19/wiki/Add-information-to-our-datasets)
 - [Create a pull request](https://github.com/covid19datahub/COVID19/wiki/Create-a-pull-request)
 - [Work with Git (advanced)](https://github.com/covid19datahub/COVID19/wiki/Work-with-Git-(advanced))
 - [Data Sources TODO list](https://github.com/covid19datahub/COVID19/wiki/Data-Sources-TODO-List)
