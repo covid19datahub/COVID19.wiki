@@ -14,7 +14,7 @@ The quality of the sources is one of our pillars. We always try to refer to gove
 
 You can improve the csv files available by (programmatically or manually) filling-in the missing values.
 An important mention is made for the "key" values of our datasets: this information can be very useful for anyone who needs to do research and analysis on our data, feel free to also add the values related to the indexing keys in the various csv files in the in case you found reliable sources.
-As for Windows, I strongly suggest the use of the [CSVFileView freeware tool](https://www.nirsoft.net/utils/csv_file_view.html) for ease of use.
+As for Windows, I strongly suggest the use of the [CSVed freeware tool](https://csved.sjfrancke.nl/index.html) for ease of use.
 For users of the Unix world, the [csvkit 1.0.5 suite](https://csvkit.readthedocs.io/en/latest/) allows you to work well on csv. This suite is integrated with a collection of Python utilities. Among these is *csvjoin*, for example.
 
 ## Get started
