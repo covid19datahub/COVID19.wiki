@@ -16,7 +16,6 @@
 | Izrael | https://data.gov.il/dataset/covid-19 | | Easy |
 | Taiwan | https://data.gov.tw/dataset/120451 | | Easy |
 | Bulgaria | https://data.egov.bg/data/resourceView/cb5d7df0-3066-4d7a-b4a1-ac26525e0f0c | | Easy |
-| Croatia | https://data.gov.hr/dataset/koronavirus | | Intermediate |
 | Ireland | https://data.gov.ie/dataset/covid19countystatisticshpscireland | | Easy |
 | Romania | https://datelazi.ro/ | | Intermediate |
 | Luxembourg | https://data.public.lu/en/datasets/covid-19-situation-generale/ | | Easy |
