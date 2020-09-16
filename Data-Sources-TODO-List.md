@@ -19,4 +19,4 @@
 | Ireland | https://data.gov.ie/dataset/covid19countystatisticshpscireland | | Easy |
 | Romania | https://datelazi.ro/ | | Intermediate |
 | Luxembourg | https://data.public.lu/en/datasets/covid-19-situation-generale/ | | Easy |
- 
+| Uruguay | https://www.mspbs.gov.py/reporte-covid19.html | | Intermediate |
