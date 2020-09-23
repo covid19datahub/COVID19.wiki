@@ -9,7 +9,6 @@
 | New Zealand    | https://www.health.govt.nz/our-work/diseases-and-conditions/covid-19-novel-coronavirus/covid-19-current-situation |           | Advanced |
 | Indonesia      | https://www.covid19.go.id/situasi-virus-corona/                          |  | Advanced |
 | Malaysia       | https://ukkdosm.github.io/covid-19                                       |                         | Advanced                |
-| Netherlands    | https://www.rivm.nl/coronavirus-covid-19/grafieken                       |                                                  | Advanced |
 | Mexico | https://datos.gob.mx/busca/dataset/informacion-referente-a-casos-covid-19-en-mexico | | Easy |
 | Izrael | https://data.gov.il/dataset/covid-19 | | Easy |
 | Taiwan | https://data.gov.tw/dataset/120451 | | Easy |
