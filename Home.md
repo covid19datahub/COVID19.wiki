@@ -3,5 +3,3 @@
 - [Create a pull request](https://github.com/covid19datahub/COVID19/wiki/Create-a-pull-request)
 - [Work with Git (advanced)](https://github.com/covid19datahub/COVID19/wiki/Work-with-Git-(advanced))
 - [Data Sources TODO list](https://github.com/covid19datahub/COVID19/wiki/Data-Sources-TODO-List)
-- [FAQ](https://github.com/covid19datahub/COVID19/wiki/Frequently-asked-questions)
-
